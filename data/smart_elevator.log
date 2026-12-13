@@ -1,0 +1,2919 @@
+2026-12-08 19:39:08,375 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-08 19:39:16,286 [INFO] models.simulation_engine: Appel à l'étage 8e annulé : aucune présence détectée
+2026-12-08 19:39:22,057 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-08 19:39:25,226 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-08 19:39:29,356 [INFO] models.simulation_engine: Appel externe validé : étage 4e, descente
+2026-12-08 19:39:31,656 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-08 19:39:34,439 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-08 19:39:34,834 [INFO] models.simulation_engine: Étage 4e : un passager entre (descente), choisissez la destination
+2026-12-08 19:39:36,647 [INFO] models.simulation_engine: Appel externe validé : étage 2e, descente
+2026-12-08 19:39:40,656 [INFO] models.simulation_engine: Appel externe validé : étage 2e, montée
+2026-12-08 19:39:42,393 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-08 19:39:47,499 [INFO] models.simulation_engine: Étage 2e : un passager entre (descente), choisissez la destination
+2026-12-08 19:40:08,631 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 19:40:13,728 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-08 19:52:15,796 [INFO] models.simulation_engine: Étage 2e : un passager entre (montée), choisissez la destination
+2026-12-08 19:52:36,817 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 19:52:43,890 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-08 19:53:04,944 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 19:53:10,530 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-08 19:53:31,594 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 20:03:31,316 [INFO] models.simulation_engine: Appel externe validé : étage 4e, descente
+2026-12-08 20:03:37,423 [INFO] models.simulation_engine: Étage 4e : un passager entre (descente), choisissez la destination
+2026-12-08 20:03:42,849 [INFO] models.simulation_engine: Appel externe validé : étage 8e, descente
+2026-12-08 20:03:46,561 [INFO] models.simulation_engine: Appel à l'étage 6e annulé : aucune présence détectée
+2026-12-08 20:03:49,762 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-08 20:03:50,922 [INFO] models.simulation_engine: Appel à l'étage 3e annulé : aucune présence détectée
+2026-12-08 20:03:57,894 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-08 20:20:59,627 [INFO] models.simulation_engine: Étage 8e : un passager entre (descente), choisissez la destination
+2026-12-08 20:21:20,656 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 20:23:07,891 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:08,104 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:08,307 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:08,509 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:08,711 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:08,912 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:09,115 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:09,316 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:09,518 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:09,719 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:09,920 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:10,122 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:10,334 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:10,537 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:10,738 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:10,939 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:11,140 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:11,343 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:12,158 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:12,358 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:12,560 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:12,774 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:12,975 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:13,176 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:13,421 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:13,623 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:13,825 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:14,027 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:14,229 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:14,432 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:14,633 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:14,862 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:15,076 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:15,279 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:15,480 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:16,521 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:16,724 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:16,927 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:17,130 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:17,333 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:17,533 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:17,735 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:17,939 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:18,142 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:18,345 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:18,549 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:23,373 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-08 20:23:29,764 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-08 20:23:30,998 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-08 20:23:32,627 [INFO] models.simulation_engine: Destination choisie : étage 8e
+2026-12-08 20:23:38,511 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:38,712 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:38,913 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:39,115 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:39,220 [INFO] models.simulation_engine: Un passager descend à l'étage 8e
+2026-12-08 20:23:39,322 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:39,523 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:39,724 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:39,935 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:40,138 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:40,351 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:40,553 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:40,756 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:40,957 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:41,159 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:41,361 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:41,564 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:41,766 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:41,974 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:42,176 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:42,379 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:42,582 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:42,784 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:42,985 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:43,188 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:43,390 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:43,591 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:43,793 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:43,994 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:44,195 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:44,397 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:44,599 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:44,800 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:45,002 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:45,203 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:45,540 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:45,818 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:45,870 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-08 20:23:46,097 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:46,377 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:46,656 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:46,919 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:47,199 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:47,467 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:47,716 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:47,995 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:48,261 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:48,539 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:48,803 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:49,068 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:49,347 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._load_current()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:49,626 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:49,907 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:50,187 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:50,468 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:50,747 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:51,025 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:51,306 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:51,584 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:51,867 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:52,145 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:52,425 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:52,705 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:52,972 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:53,237 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:53,518 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:53,799 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:54,064 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:54,343 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:54,605 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:54,825 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:55,074 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:55,321 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:55,577 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:55,859 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:56,125 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:56,405 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:56,672 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:56,948 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:57,227 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:57,508 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:57,773 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:58,052 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self._refresh_ml_labels()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:58,318 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:58,584 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:58,848 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:59,128 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:59,406 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:59,686 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:23:59,954 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:00,233 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:00,499 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:00,746 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:01,004 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:01,289 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:01,571 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:01,851 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    elif tab == "Machine Learning":
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:02,133 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:02,411 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:02,692 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:02,958 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:03,240 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:03,519 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:03,786 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:04,065 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:04,345 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:04,611 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:04,892 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:05,159 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:05,425 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:05,706 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:05,973 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:06,224 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    self.m_cards["Portes"].set(snap["doors"].value)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:06,504 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:06,783 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:06,875 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 20:24:07,061 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:07,326 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:07,590 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:07,855 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:08,121 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:08,385 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:08,666 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:08,931 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:09,200 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:09,468 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:09,731 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:09,994 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:10,262 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:10,540 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:10,819 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:11,098 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:11,343 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:11,557 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:11,758 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:11,960 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:12,162 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:12,363 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:12,564 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:12,773 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:12,973 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:13,175 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:13,376 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:13,578 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:13,781 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:13,984 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:14,186 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:14,387 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:14,589 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:14,790 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:15,075 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:15,469 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:15,670 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:15,872 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:16,074 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:16,277 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:16,478 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:16,679 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:16,881 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:17,084 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:17,285 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:17,487 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:17,688 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:17,889 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:18,091 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:18,315 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:18,533 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:18,758 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:18,959 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:19,162 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:19,379 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:19,602 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:19,804 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:20,006 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:20,207 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:20,479 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:20,680 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:20,881 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:21,082 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:21,354 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:21,618 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:21,866 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:22,117 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:22,382 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:22,640 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:22,855 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:23,056 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:23,314 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:23,627 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:23,920 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:24,144 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:24,387 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:24,638 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:24,916 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:25,157 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:25,359 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:25,560 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:25,761 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:25,962 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:26,164 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:26,444 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:26,692 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:26,952 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:27,161 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:27,363 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:27,563 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:27,783 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:28,078 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:28,366 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:28,584 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:28,785 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:28,987 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:29,187 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:29,405 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:29,606 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 426, in refresh
+    tab = self.tabs.get()
+        ^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:29,811 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:30,012 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:30,214 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:30,415 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:30,618 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:30,821 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:31,023 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 416, in refresh
+    loader = {"Appels": self._load_calls, "Historique": self._load_history, "Statistiques": self._load_stats,
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:31,232 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:31,435 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:31,637 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:31,839 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:32,052 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:32,254 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:32,455 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:32,657 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:32,859 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:33,060 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:33,263 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:33,467 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:33,673 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:33,873 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:34,075 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:34,278 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:34,481 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:34,683 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:34,885 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:35,087 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:35,288 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:35,490 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:35,692 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:35,895 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:24:36,096 [ERROR] views.main_window: Erreur dans la boucle de simulation
+Traceback (most recent call last):
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\main_window.py", line 119, in _tick
+    view.refresh(snap)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADEM\OneDrive\Desktop\smart_elevator (3)\smart_elevator\views\admin_view.py", line 428, in refresh
+    emergency = snap["mode"].name == "EMERGENCY"
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'AdminView' object has no attribute '_load_current'. Did you mean: 'grab_current'?
+2026-12-08 20:31:39,737 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-08 20:31:44,928 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-08 20:31:47,395 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-08 20:31:49,114 [INFO] models.simulation_engine: Destination choisie : étage 6e
+2026-12-08 20:31:52,664 [INFO] models.simulation_engine: Un passager descend à l'étage 6e
+2026-12-08 20:32:02,352 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-08 20:32:23,436 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 20:44:09,166 [INFO] models.simulation_engine: Appel externe validé : étage 6e, montée
+2026-12-08 20:44:14,345 [INFO] models.simulation_engine: Appel externe validé : étage 6e, descente
+2026-12-08 20:44:18,332 [INFO] models.simulation_engine: Étage 6e : un passager entre (montée), choisissez la destination
+2026-12-08 20:44:19,397 [INFO] models.simulation_engine: Étage 6e : un passager entre (descente), choisissez la destination
+2026-12-08 20:44:21,227 [INFO] models.simulation_engine: Destination choisie : étage 7e
+2026-12-08 20:44:22,771 [INFO] models.simulation_engine: Destination choisie : étage 4e
+2026-12-08 20:44:27,875 [INFO] models.simulation_engine: Un passager descend à l'étage 4e
+2026-12-08 20:44:37,496 [INFO] models.simulation_engine: Un passager descend à l'étage 7e
+2026-12-08 20:47:02,828 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-08 20:49:20,205 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-08 20:49:31,148 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-08 20:58:04,685 [INFO] models.simulation_engine: MODE URGENCE activé à l'étage RDC
+2026-12-08 20:58:04,751 [INFO] models.simulation_engine: Personne en urgence prise en charge à l'étage RDC : choisissez la destination
+2026-12-08 20:58:12,960 [INFO] models.simulation_engine: Appel descente à l'étage 9e enregistré mais suspendu (mode urgence)
+2026-12-08 20:58:16,321 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-08 20:58:31,981 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-08 20:58:31,985 [INFO] models.simulation_engine: Fin du mode urgence : 1 appel(s) normal(aux) repris
+2026-12-08 20:58:33,031 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-08 20:58:41,995 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-08 20:58:45,938 [INFO] models.simulation_engine: Appel externe validé : étage 4e, descente
+2026-12-08 20:58:48,539 [INFO] models.simulation_engine: Appel externe validé : étage 3e, montée
+2026-12-08 20:58:51,619 [INFO] models.simulation_engine: Étage 4e : un passager entre (descente), choisissez la destination
+2026-12-08 20:58:54,451 [INFO] models.simulation_engine: Destination choisie : étage 1er
+2026-12-08 20:59:01,034 [INFO] models.simulation_engine: Un passager descend à l'étage 1er
+2026-12-08 20:59:07,593 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-08 20:59:17,420 [INFO] models.simulation_engine: Étage 3e : un passager entre (montée), choisissez la destination
+2026-12-08 20:59:38,426 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-08 21:35:17,709 [INFO] models.simulation_engine: MODE URGENCE activé à l'étage 9e
+2026-12-08 21:35:31,428 [INFO] models.simulation_engine: Personne en urgence prise en charge à l'étage 9e : choisissez la destination
+2026-12-08 21:35:32,819 [INFO] models.simulation_engine: Destination choisie : étage 2e
+2026-12-08 21:35:45,438 [INFO] models.simulation_engine: Un passager descend à l'étage 2e
+2026-12-08 21:35:45,440 [INFO] models.simulation_engine: Fin du mode urgence : 0 appel(s) normal(aux) repris
+2026-12-08 21:35:53,375 [INFO] models.simulation_engine: Appel à l'étage 6e annulé : aucune présence détectée
+2026-12-08 21:35:57,878 [INFO] models.simulation_engine: Appel à l'étage 2e annulé : aucune présence détectée
+2026-12-08 21:36:21,312 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-08 21:39:22,957 [INFO] models.simulation_engine: MODE URGENCE activé à l'étage RDC
+2026-12-08 21:39:23,059 [INFO] models.simulation_engine: Personne en urgence prise en charge à l'étage RDC : choisissez la destination
+2026-12-08 21:39:29,826 [INFO] models.simulation_engine: Destination choisie : étage 8e
+2026-12-08 21:39:44,047 [INFO] models.simulation_engine: Un passager descend à l'étage 8e
+2026-12-08 21:39:44,049 [INFO] models.simulation_engine: Fin du mode urgence : 0 appel(s) normal(aux) repris
+2026-12-08 21:42:26,106 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-09 09:24:26,402 [INFO] models.simulation_engine: Appel à l'étage 9e annulé : aucune présence détectée
+2026-12-09 09:24:37,423 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-09 09:24:43,927 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-09 09:24:45,099 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-09 09:24:57,180 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-09 09:25:05,313 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-09 09:25:06,360 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-09 09:25:09,110 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-09 09:25:24,853 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-09 09:25:43,092 [INFO] models.simulation_engine: MODE URGENCE activé à l'étage 9e
+2026-12-09 09:25:56,986 [INFO] models.simulation_engine: Personne en urgence prise en charge à l'étage 9e : choisissez la destination
+2026-12-09 09:25:59,477 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-09 09:26:15,160 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-09 09:26:15,164 [INFO] models.simulation_engine: Fin du mode urgence : 0 appel(s) normal(aux) repris
+2026-12-09 09:30:44,174 [INFO] models.simulation_engine: Appel externe validé : étage 1er, montée
+2026-12-09 09:30:45,738 [INFO] models.simulation_engine: Étage 1er : un passager entre (montée), choisissez la destination
+2026-12-09 09:30:49,853 [INFO] models.simulation_engine: Destination choisie : étage 7e
+2026-12-09 09:30:54,185 [INFO] models.simulation_engine: Appel externe validé : étage 3e, montée
+2026-12-09 09:30:54,915 [INFO] models.simulation_engine: Étage 3e : un passager entre (montée), choisissez la destination
+2026-12-09 09:30:57,830 [INFO] models.simulation_engine: Destination choisie : étage 6e
+2026-12-09 09:31:04,432 [INFO] models.simulation_engine: Un passager descend à l'étage 6e
+2026-12-09 09:31:11,016 [INFO] models.simulation_engine: Un passager descend à l'étage 7e
+2026-12-09 09:33:16,024 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 10:40:21,266 [INFO] models.simulation_engine: Appel externe validé : étage 1er, montée
+2026-12-13 10:40:22,816 [INFO] models.simulation_engine: Étage 1er : un passager entre (montée), choisissez la destination
+2026-12-13 10:40:25,576 [INFO] models.simulation_engine: Destination choisie : étage 8e
+2026-12-13 10:40:31,890 [INFO] models.simulation_engine: Appel externe validé : étage 6e, montée
+2026-12-13 10:40:34,184 [INFO] models.simulation_engine: Appel externe validé : étage 6e, descente
+2026-12-13 10:40:35,133 [INFO] models.simulation_engine: Étage 6e : un passager entre (montée), choisissez la destination
+2026-12-13 10:40:36,184 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (0 kg) : une personne doit sortir
+2026-12-13 10:40:38,264 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 10:40:46,169 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 10:40:55,129 [INFO] models.simulation_engine: Appel externe validé : étage 6e, montée
+2026-12-13 10:40:56,175 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 10:41:07,011 [INFO] models.simulation_engine: Appel externe validé : étage 8e, montée
+2026-12-13 10:41:09,764 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 10:41:10,661 [INFO] models.simulation_engine: Simulation démarrée
+2026-12-13 10:41:44,667 [INFO] models.simulation_engine: Étage 6e : un passager entre (montée), choisissez la destination
+2026-12-13 10:41:45,718 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (0 kg) : une personne doit sortir
+2026-12-13 10:41:48,607 [INFO] models.simulation_engine: Destination choisie : étage 8e
+2026-12-13 10:41:55,709 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 10:42:17,149 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 10:42:35,901 [INFO] models.simulation_engine: Simulation démarrée
+2026-12-13 10:42:40,756 [INFO] models.simulation_engine: Appel externe validé : étage RDC, montée
+2026-12-13 10:42:47,074 [INFO] models.simulation_engine: Appel externe validé : étage 1er, montée
+2026-12-13 10:42:51,540 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 10:43:07,066 [INFO] models.simulation_engine: Étage RDC : un passager entre (montée), choisissez la destination
+2026-12-13 10:43:23,953 [INFO] models.simulation_engine: Destination choisie : étage 2e
+2026-12-13 10:43:27,547 [INFO] models.simulation_engine: Étage 1er : un passager entre (montée), choisissez la destination
+2026-12-13 10:43:34,173 [INFO] models.simulation_engine: Destination choisie : étage 4e
+2026-12-13 10:43:35,112 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-13 10:43:37,769 [INFO] models.simulation_engine: Un passager descend à l'étage 2e
+2026-12-13 10:43:45,862 [INFO] models.simulation_engine: Un passager descend à l'étage 4e
+2026-12-13 10:43:45,864 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-13 10:43:55,376 [INFO] models.simulation_engine: Destination choisie : étage 6e
+2026-12-13 10:44:00,486 [INFO] models.simulation_engine: Un passager descend à l'étage 6e
+2026-12-13 10:44:01,531 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (0 kg) : une personne doit sortir
+2026-12-13 10:44:15,469 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 10:44:17,806 [INFO] models.simulation_engine: Simulation démarrée
+2026-12-13 10:47:56,118 [INFO] models.simulation_engine: Étage 8e : un passager entre (montée), choisissez la destination
+2026-12-13 10:48:17,415 [INFO] models.simulation_engine: Aucune destination choisie : le passager a quitté la cabine
+2026-12-13 10:48:24,468 [INFO] models.simulation_engine: Étage 6e : un passager entre (descente), choisissez la destination
+2026-12-13 10:48:29,793 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 10:48:40,941 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 10:48:45,461 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 11:05:28,480 [INFO] models.simulation_engine: Appel externe validé : étage 1er, montée
+2026-12-13 11:05:30,026 [INFO] models.simulation_engine: Étage 1er : un passager entre (montée), choisissez la destination
+2026-12-13 11:05:30,987 [INFO] models.simulation_engine: Appel externe validé : étage 2e, montée
+2026-12-13 11:05:33,757 [INFO] models.simulation_engine: Appel externe validé : étage 3e, montée
+2026-12-13 11:05:34,847 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:05:37,714 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-13 11:05:38,401 [INFO] models.simulation_engine: Étage 2e : un passager entre (montée), choisissez la destination
+2026-12-13 11:05:40,381 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-13 11:05:41,919 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:05:45,215 [INFO] models.simulation_engine: Appel externe validé : étage 6e, montée
+2026-12-13 11:05:45,476 [INFO] models.simulation_engine: Étage 3e : un passager entre (montée), choisissez la destination
+2026-12-13 11:05:47,048 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:05:50,617 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-13 11:05:51,692 [INFO] models.simulation_engine: Appel externe validé : étage 7e, montée
+2026-12-13 11:05:52,746 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:05:56,312 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-13 11:05:56,807 [INFO] models.simulation_engine: Appel externe validé : étage 8e, montée
+2026-12-13 11:05:58,432 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:06:02,068 [INFO] models.simulation_engine: Étage 6e : un passager entre (montée), choisissez la destination
+2026-12-13 11:06:08,864 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:06:12,452 [INFO] models.simulation_engine: Étage 7e : un passager entre (montée), choisissez la destination
+2026-12-13 11:06:14,246 [INFO] models.simulation_engine: Appel externe validé : étage 8e, descente
+2026-12-13 11:06:15,694 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:06:19,240 [INFO] models.simulation_engine: Étage 8e : un passager entre (montée), choisissez la destination
+2026-12-13 11:06:20,289 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (0 kg) : une personne doit sortir
+2026-12-13 11:06:20,783 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:06:30,274 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:06:40,293 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:06:50,304 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:00,309 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:10,316 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:20,340 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:30,349 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:40,371 [INFO] models.simulation_engine: Un passager (0 kg) est sorti de la cabine (automatique)
+2026-12-13 11:07:40,453 [INFO] models.simulation_engine: Poids normal (0 kg) : fermeture des portes autorisée
+2026-12-13 11:07:55,332 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-13 11:08:04,924 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 11:13:37,063 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-13 11:13:40,175 [INFO] models.simulation_engine: Destination choisie : étage 1er
+2026-12-13 11:13:43,763 [INFO] models.simulation_engine: Étage 8e : un passager entre (descente), choisissez la destination
+2026-12-13 11:13:45,152 [INFO] models.simulation_engine: Destination choisie : étage 1er
+2026-12-13 11:13:57,934 [INFO] models.simulation_engine: Un passager descend à l'étage 1er
+2026-12-13 11:13:57,937 [INFO] models.simulation_engine: Un passager descend à l'étage 1er
+2026-12-13 11:14:08,100 [INFO] models.simulation_engine: Appel externe validé : étage 2e, montée
+2026-12-13 11:14:09,646 [INFO] models.simulation_engine: Étage 2e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:10,842 [INFO] models.simulation_engine: Appel externe validé : étage 3e, montée
+2026-12-13 11:14:13,377 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-13 11:14:15,971 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-13 11:14:16,975 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:20,547 [INFO] models.simulation_engine: Étage 3e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:21,853 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:21,883 [INFO] models.simulation_engine: Appel externe validé : étage 6e, montée
+2026-12-13 11:14:25,459 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:26,113 [INFO] models.simulation_engine: Appel externe validé : étage 7e, montée
+2026-12-13 11:14:26,159 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:32,125 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:34,591 [INFO] models.simulation_engine: Appel externe validé : étage 8e, montée
+2026-12-13 11:14:35,271 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:38,848 [INFO] models.simulation_engine: Étage 6e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:40,670 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-13 11:14:41,732 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:45,326 [INFO] models.simulation_engine: Étage 7e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:51,178 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:54,767 [INFO] models.simulation_engine: Étage 8e : un passager entre (montée), choisissez la destination
+2026-12-13 11:14:56,167 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:14:59,740 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,743 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,746 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,749 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,753 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,756 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:14:59,759 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:15:00,790 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (0 kg) : une personne doit sortir
+2026-12-13 11:15:00,830 [INFO] models.simulation_engine: Poids normal (0 kg) : fermeture des portes autorisée
+2026-12-13 11:15:35,301 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 11:18:28,981 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-13 11:18:35,151 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:18:38,618 [INFO] models.simulation_engine: Appel externe validé : étage 7e, montée
+2026-12-13 11:18:41,276 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-13 11:18:44,281 [INFO] models.simulation_engine: Appel externe validé : étage 3e, descente
+2026-12-13 11:18:46,313 [INFO] models.simulation_engine: Étage 3e : un passager entre (descente), choisissez la destination
+2026-12-13 11:18:48,023 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:18:51,765 [INFO] models.simulation_engine: Appel externe validé : étage 2e, descente
+2026-12-13 11:18:54,586 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 11:18:54,589 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 11:19:00,461 [INFO] models.simulation_engine: Appel externe validé : étage 1er, montée
+2026-12-13 11:19:01,196 [INFO] models.simulation_engine: Étage 1er : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:02,191 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:19:08,082 [INFO] models.simulation_engine: Appel externe validé : étage 2e, montée
+2026-12-13 11:19:10,812 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:11,013 [INFO] models.simulation_engine: Appel externe validé : étage 3e, montée
+2026-12-13 11:19:11,924 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:19:18,533 [INFO] models.simulation_engine: Étage 7e : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:18,917 [INFO] models.simulation_engine: Appel externe validé : étage 5e, montée
+2026-12-13 11:19:20,998 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:19:24,738 [INFO] models.simulation_engine: Appel externe validé : étage 8e, montée
+2026-12-13 11:19:26,091 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:19:26,094 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:19:26,097 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:19:41,809 [INFO] models.simulation_engine: Étage 2e : un passager entre (descente), choisissez la destination
+2026-12-13 11:19:42,459 [INFO] models.simulation_engine: Appel externe validé : étage 4e, montée
+2026-12-13 11:19:42,857 [INFO] models.simulation_engine: Étage 2e : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:43,368 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:19:49,351 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:19:52,908 [INFO] models.simulation_engine: Étage 3e : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:54,615 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:19:58,226 [INFO] models.simulation_engine: Étage 4e : un passager entre (montée), choisissez la destination
+2026-12-13 11:19:59,275 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (340 kg) : une personne doit sortir
+2026-12-13 11:20:03,005 [INFO] models.simulation_engine: Un passager (102 kg) est sorti de la cabine
+2026-12-13 11:20:03,015 [INFO] models.simulation_engine: Poids normal (238 kg) : fermeture des portes autorisée
+2026-12-13 11:20:08,577 [INFO] models.simulation_engine: Étage 5e : un passager entre (montée), choisissez la destination
+2026-12-13 11:20:12,028 [INFO] models.simulation_engine: Simulation arrêtée
+2026-12-13 11:22:49,076 [INFO] models.simulation_engine: Étage 8e : un passager entre (montée), choisissez la destination
+2026-12-13 11:22:57,887 [INFO] models.simulation_engine: Appel externe validé : étage 7e, descente
+2026-12-13 11:23:00,925 [INFO] models.simulation_engine: Appel externe validé : étage 6e, descente
+2026-12-13 11:23:04,076 [INFO] models.simulation_engine: Appel externe validé : étage 5e, descente
+2026-12-13 11:23:08,696 [INFO] models.simulation_engine: Destination choisie : étage 9e
+2026-12-13 11:23:12,256 [INFO] models.simulation_engine: Un passager descend à l'étage 9e
+2026-12-13 11:23:15,674 [INFO] models.simulation_engine: Appel externe validé : étage 4e, descente
+2026-12-13 11:23:20,373 [INFO] models.simulation_engine: Étage 7e : un passager entre (descente), choisissez la destination
+2026-12-13 11:23:21,823 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:23:25,378 [INFO] models.simulation_engine: Étage 6e : un passager entre (descente), choisissez la destination
+2026-12-13 11:23:26,265 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:23:31,973 [INFO] models.simulation_engine: Étage 5e : un passager entre (descente), choisissez la destination
+2026-12-13 11:23:34,967 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:23:36,335 [INFO] models.simulation_engine: Appel externe validé : étage 3e, descente
+2026-12-13 11:23:38,551 [INFO] models.simulation_engine: Étage 4e : un passager entre (descente), choisissez la destination
+2026-12-13 11:23:39,585 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (320 kg) : une personne doit sortir
+2026-12-13 11:23:41,725 [INFO] models.simulation_engine: Un passager (102 kg) est sorti de la cabine
+2026-12-13 11:23:41,752 [INFO] models.simulation_engine: Poids normal (219 kg) : fermeture des portes autorisée
+2026-12-13 11:26:09,180 [INFO] models.simulation_engine: Étage 3e : un passager entre (descente), choisissez la destination
+2026-12-13 11:27:55,779 [INFO] models.simulation_engine: Appel externe validé : étage 9e, descente
+2026-12-13 11:28:01,370 [INFO] models.simulation_engine: Appel externe validé : étage 8e, descente
+2026-12-13 11:28:04,001 [INFO] models.simulation_engine: Appel externe validé : étage 7e, descente
+2026-12-13 11:28:06,544 [INFO] models.simulation_engine: Appel externe validé : étage 6e, descente
+2026-12-13 11:28:09,404 [INFO] models.simulation_engine: Appel externe validé : étage 5e, descente
+2026-12-13 11:28:09,491 [INFO] models.simulation_engine: Étage 9e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:10,696 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:28:14,256 [INFO] models.simulation_engine: Étage 8e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:15,486 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:28:19,036 [INFO] models.simulation_engine: Étage 7e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:19,491 [INFO] models.simulation_engine: Appel externe validé : étage 4e, descente
+2026-12-13 11:28:19,743 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:28:25,625 [INFO] models.simulation_engine: Étage 6e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:28,141 [INFO] models.simulation_engine: Appel externe validé : étage 3e, descente
+2026-12-13 11:28:29,992 [INFO] models.simulation_engine: Destination choisie : étage RDC
+2026-12-13 11:28:33,557 [INFO] models.simulation_engine: Étage 5e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:34,613 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (377 kg) : une personne doit sortir
+2026-12-13 11:28:44,606 [INFO] models.simulation_engine: Un passager (109 kg) est sorti de la cabine (automatique)
+2026-12-13 11:28:44,665 [INFO] models.simulation_engine: Poids normal (268 kg) : fermeture des portes autorisée
+2026-12-13 11:28:50,216 [INFO] models.simulation_engine: Étage 4e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:51,270 [INFO] models.simulation_engine: ⚠ POIDS MAXIMAL ATTEINT (368 kg) : une personne doit sortir
+2026-12-13 11:28:52,893 [INFO] models.simulation_engine: Un passager (100 kg) est sorti de la cabine
+2026-12-13 11:28:52,924 [INFO] models.simulation_engine: Poids normal (268 kg) : fermeture des portes autorisée
+2026-12-13 11:28:58,453 [INFO] models.simulation_engine: Étage 3e : un passager entre (descente), choisissez la destination
+2026-12-13 11:28:59,181 [INFO] models.simulation_engine: Un passager (102 kg) est sorti de la cabine
+2026-12-13 11:29:08,131 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 11:29:08,134 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 11:29:08,138 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
+2026-12-13 11:29:08,141 [INFO] models.simulation_engine: Un passager descend à l'étage RDC
